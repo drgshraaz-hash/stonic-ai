@@ -1,4 +1,4 @@
-# Stonic AI — Voice Assistant 💕
+# DREAM AI — Voice Assistant 💕
 
 Futuristic "Jarvis-style" AI voice assistant (Hinglish) — ab **girlfriend / best-friend** persona ke saath, **real AI brain** aur **phone control** ke saath. Ek file ka web app + ready-to-install Android APK.
 
